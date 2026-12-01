@@ -4,7 +4,7 @@
 #define MyDateString GetDateTimeString('yyyy/mm/dd', '.', '');
 #define MyAppPublisher "OpenAudit Classic GPL3 Projekt"
 #define MyAppURL "https://github.com/svenbolte/Open-Audit-Classic"
-#define Inhalte "Apache 2.4.69x64-VS18/libcurl8.12, MySQLMariaDB 10.11.19x64(LTS), PHP 8.4.27-1-x64-thsafe, phpMyAdmin 5.2.3x64, NMap 7.991, NPCap 1.89 (für nmap), Wordpress 7.1.4, VC17Runtimes aktuell, MariaDB ODBC 3.2.9"
+#define Inhalte "Apache 2.4.71x64-VS18/libcurl8.12, MySQLMariaDB 10.11.20x64(LTS), PHP 8.4.28-x64-thsafe, phpMyAdmin 5.2.3x64, NMap 7.993, NPCap 1.90 (für nmap), Wordpress 7.1.5, VC17Runtimes aktuell, MariaDB ODBC 3.2.9"
 
 [Setup]
 PrivilegesRequired=admin
@@ -70,7 +70,7 @@ Filename: "{app}\apache\makecert2.cmd"; Flags: shellexec postinstall runascurren
 Filename: "{app}\apache\oa-importcert.cmd"; Flags: shellexec postinstall runascurrentuser; Description: "Zertifikat in Browser importieren"; Check: NoRunSwitch
 Filename: "{app}\apache\apache_installservice-win10.cmd"; Flags: shellexec postinstall runascurrentuser; Description: "Apache ab Win10 als Dienst und starten"; Check: NoRunSwitch
 Filename: "{app}\mysql\mysql_installservice-win10.cmd"; Flags: shellexec postinstall runascurrentuser; Description: "MySQL ab Win10 als Dienst und starten"; Check: NoRunSwitch
-Filename: "{app}\nmap\npcap-1.89.exe"; Flags: shellexec postinstall runascurrentuser; Description: "für NMAP benötigtes NPCap installieren"; Check: NoRunSwitch
+Filename: "{app}\nmap\npcap-1.90.exe"; Flags: shellexec postinstall runascurrentuser; Description: "für NMAP benötigtes NPCap installieren"; Check: NoRunSwitch
 Filename: "{app}\vcruntimes\vc_redist.x86.exe"; Parameters: "/q /norestart"; Flags: waituntilterminated shellexec postinstall; Description: "VC Runtime 2019 x86 für NMAP installieren"; StatusMsg: "Installing VC2019/x86 Redist for NMAP"; Check: VC2013RedistNeedsInstall
 
 [Types]
